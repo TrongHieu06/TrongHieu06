@@ -1,16 +1,15 @@
-## Hi there 👋
+## Xin chào, mình là Lê Trọng Hiếu 👋
 
-<!--
-**TrongHieu06/TrongHieu06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình là sinh viên đại học, ngành **Kỹ thuật Điều khiển và Tự động hóa**. Mình yêu thích điện tử, hệ thống nhúng và PLC trong công nghiệp.
 
-Here are some ideas to get you started:
+### 🛠️ Ngôn ngữ lập trình
+- C#
+- C / C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Lĩnh vực quan tâm
+- ⚡ Điện tử
+- 🔌 Hệ thống nhúng
+- 🏭 PLC và tự động hóa công nghiệp
+
+### 🌱 Mục tiêu
+Học hỏi thêm, tích lũy kinh nghiệm qua các dự án thực tế và chia sẻ những gì mình làm được tại đây.
